@@ -1,2 +1,2 @@
 # kizzie-photography
-Photography portfolio and booking website
+matriculation booking website
